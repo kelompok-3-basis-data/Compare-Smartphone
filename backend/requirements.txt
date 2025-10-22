@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic
+SQLAlchemy
+mysql-connector-python
+python-dotenv
